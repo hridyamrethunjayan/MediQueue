@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102b46"><title>MediQueue — Smart Patient Queue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="toast-region" aria-live="polite"></div>
+  <section id="public-screen" class="public-shell">
+    <div class="public-brand"><div class="brand-mark">✚</div><span>Medi<span>Queue</span></span></div>
+    <div class="public-layout">
+      <div class="public-copy"><div class="eyebrow"><span class="pulse-dot"></span> SMART CARE, LESS WAITING</div><h1>Better care starts with a <em>better queue.</em></h1><p>Simple, transparent patient flow for clinics and hospitals. Register for a visit or sign in to manage your department.</p><div class="public-points"><div><b>01</b><span>Register in seconds</span></div><div><b>02</b><span>Get your live token</span></div><div><b>03</b><span>Know when it's your turn</span></div></div></div>
+      <div class="entry-card"><div class="tabs"><button class="tab active" data-tab="register">Patient registration</button><button class="tab" data-tab="track">Track token</button><button class="tab" data-tab="login">Staff login</button></div>
+        <form id="register-form" class="tab-panel"><div class="card-heading"><span class="mini-icon">＋</span><div><h2>Book your queue token</h2><p>Enter your details to join a doctor's queue.</p></div></div><label>Full name<input name="name" required minlength="2" maxlength="80" placeholder="e.g. Priya Kumar"></label><div class="field-row"><label>Age<input name="age" required type="number" min="1" max="120" placeholder="Age"></label><label>Phone number<input name="phone" required minlength="7" maxlength="20" placeholder="+91 98765 43210"></label></div><label>Select doctor<select name="doctorId" id="public-doctor" required><option value="">Loading doctors…</option></select></label><label class="check-line"><input name="emergency" type="checkbox"><span>Emergency priority <small>For urgent cases only. Staff should verify.</small></span></label><button class="btn primary full" type="submit">Generate my token <span>→</span></button><p class="fine-print">By registering, you confirm that the details provided are accurate.</p></form>
+        <form id="track-form" class="tab-panel hidden"><div class="card-heading"><span class="mini-icon">⌁</span><div><h2>Track your visit</h2><p>Enter the token printed at registration.</p></div></div><label>Queue token<input name="token" required placeholder="e.g. MQ01-20261112-001"></label><button class="btn primary full" type="submit">Track my position <span>→</span></button><div id="track-result" class="track-result hidden"></div></form>
+        <form id="login-form" class="tab-panel hidden"><div class="card-heading"><span class="mini-icon">⌑</span><div><h2>Welcome back</h2><p>Sign in to your MediQueue workspace.</p></div></div><label>Username<input name="username" autocomplete="username" required placeholder="Enter username"></label><label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Enter password"></label><button class="btn primary full" type="submit">Sign in securely <span>→</span></button><p class="fine-print">Staff access only. Contact your administrator if you need an account.</p></form>
+      </div>
+    </div><div class="public-footer"><span>© 2026 MediQueue</span><span>Designed for calmer, smarter care.</span><span><i class="pulse-dot"></i> Local clinic system</span></div>
+  </section>
+
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar"><div class="side-brand"><div class="brand-mark">✚</div><span>Medi<span>Queue</span></span></div><div class="workspace-label">WORKSPACE</div><nav id="main-nav"></nav><div class="sidebar-bottom"><div class="secure-note"><span>⌑</span><div><b>Secure workspace</b><small>Session protected</small></div><i></i></div><button id="logout-btn" class="logout-btn">↪ <span>Sign out</span></button></div></aside>
+    <main class="main-area"><header class="topbar"><div><div class="crumb">MediQueue <span>/</span> <b id="page-crumb">Overview</b></div><h1 id="page-title">Overview</h1></div><div class="top-actions"><div class="live-status"><i class="pulse-dot"></i> Live updates</div><div class="profile-chip"><div class="avatar" id="profile-avatar">A</div><div><b id="profile-name">Administrator</b><small id="profile-role">Administrator</small></div></div></div></header><div id="page-content" class="page-content"><div class="loading-state">Loading workspace…</div></div><footer class="app-footer">MediQueue <span>·</span> Smart Patient Queue Management <span class="footer-right">Updates every 5 seconds</span></footer></main>
+  </div>
+  <script src="/js/app.js"></script>
+</body></html>

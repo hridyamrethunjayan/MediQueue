@@ -1,0 +1,13 @@
+/build/
+/out/
+.vs/
+.vscode/
+CMakeUserPresets.json
+*.db
+*.db-shm
+*.db-wal
+*.log
+.env
+database/.initialized
+
+vcpkg_installed/
